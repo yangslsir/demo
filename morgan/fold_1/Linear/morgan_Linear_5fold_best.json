@@ -1,0 +1,8 @@
+{
+    "descriptor": "morgan",
+    "model": "Linear",
+    "n_folds": 5,
+    "best_params": {},
+    "best_mae": 30.699714161017503,
+    "param_grid": {}
+}

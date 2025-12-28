@@ -1,0 +1,26 @@
+{
+    "descriptor": "morgan",
+    "model": "SVM",
+    "n_folds": 5,
+    "best_params": {
+        "C": 100,
+        "epsilon": 0.01,
+        "gamma": "scale"
+    },
+    "best_mae": 27.473268084098464,
+    "param_grid": {
+        "C": [
+            1,
+            10,
+            100
+        ],
+        "gamma": [
+            "scale",
+            "auto"
+        ],
+        "epsilon": [
+            0.01,
+            0.1
+        ]
+    }
+}

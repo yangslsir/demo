@@ -1,0 +1,27 @@
+{
+    "descriptor": "morgan",
+    "model": "KNN",
+    "n_folds": 5,
+    "best_params": {
+        "n_neighbors": 3,
+        "p": 1,
+        "weights": "distance"
+    },
+    "best_mae": 32.06790915156208,
+    "param_grid": {
+        "n_neighbors": [
+            3,
+            5,
+            7,
+            9
+        ],
+        "weights": [
+            "uniform",
+            "distance"
+        ],
+        "p": [
+            1,
+            2
+        ]
+    }
+}
